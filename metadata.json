@@ -1,0 +1,6 @@
+{
+  "name": "Bit by Bit - CSS & JavaScript Academy",
+  "description": "An interactive 40-level puzzle game teaching real CSS and JavaScript with Bit the robot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
