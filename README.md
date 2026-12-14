@@ -2,6 +2,10 @@
 
 Learn CSS and JavaScript by solving 40 puzzles with Bit the robot. Edit a solution, check it against the level requirements and return later with saved progress.
 
+[Open live demo](https://yuvvalhushcoder.github.io/bit-by-bit/)
+
+![bit-by-bit preview](https://github.com/user-attachments/assets/658ff288-0c40-4994-8a1b-bcb6ff992641)
+
 ## Try it locally
 
 ```sh
